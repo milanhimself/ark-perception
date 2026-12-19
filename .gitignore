@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+meter/demo.csv
+meter/demo.png
+*.mp4
+*.pt
+*.tflite
+flow/results/*.png
+flow/results/*.gif
+runs/

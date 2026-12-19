@@ -1,0 +1,15 @@
+ultralytics==8.3.203
+gdown>=6.0
+tensorflow>=2.18,<2.20
+tf-keras>=2.18,<2.20
+onnx>=1.16,<1.19
+onnxruntime
+onnxslim
+onnx2tf>=1.26.3,<1.29
+sng4onnx
+onnx-graphsurgeon
+ai-edge-litert
+numpy>=1.26,<2.2
+opencv-python>=4.9,<4.12
+PyYAML
+Pillow>=10
